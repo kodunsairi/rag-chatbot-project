@@ -1,4 +1,6 @@
-# LangChain RAG Project
+# LangChain RAG Project 🚀
+
+> **Not:** Bu proje, baştan sona **Antigravity** (Yapay Zeka Kodlama Asistanı) ile omuz omuza (pair programming) geliştirilmiştir. 🦾
 
 Bu proje, LangChain, OpenAI ve ChromaDB kullanarak oluşturulmuş temel bir Retrieval-Augmented Generation (RAG) uygulamasıdır. Web üzerinden (örneğin Wikipedia'dan) okuduğu uzun içerikleri bir vektör veritabanına kaydeder ve ardından kullanıcının sorularına sadece bu belgeleri kaynak alarak yanıt verir.
 
