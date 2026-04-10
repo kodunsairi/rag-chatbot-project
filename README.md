@@ -1,30 +1,30 @@
 # LangChain RAG Project 🚀
 
-> **Not:** Bu proje, baştan sona **Antigravity** (Yapay Zeka Kodlama Asistanı) ile omuz omuza (pair programming) geliştirilmiştir. 🦾
+> **Note:** This project was developed from start to finish via pair programming with **Antigravity** (AI Coding Assistant). 🦾
 
-Bu proje, LangChain, OpenAI ve ChromaDB kullanarak oluşturulmuş temel bir Retrieval-Augmented Generation (RAG) uygulamasıdır. Web üzerinden (örneğin Wikipedia'dan) okuduğu uzun içerikleri bir vektör veritabanına kaydeder ve ardından kullanıcının sorularına sadece bu belgeleri kaynak alarak yanıt verir.
+This project is a foundational Retrieval-Augmented Generation (RAG) application built using LangChain, OpenAI, and ChromaDB. It fetches long-form content from the web (e.g., Wikipedia), saves it into a vector database, and then answers user questions strictly based on these source documents.
 
-## Özellikler
-- **Web Okuma (WebBaseLoader):** Belirtilen bir veya daha fazla URL'deki içeriği alır.
-- **Akıllı Metin Bölme:** `RecursiveCharacterTextSplitter` ile uzun metinleri LLM'in anlayabileceği küçük ve örtüşen (overlap) parçalara ayırır.
-- **Yerel Vektör Depolama:** `Chroma` kullanarak oluşturulan vektör veritabanı (OpenAI Embeddings) projenizde yer alan `.chroma` klasöründe kalıcı olarak (persist) saklanır.
-- **İnteraktif Terminal Botu:** Kullanıcının konsol üzerinden sürekli soru sorabileceği bir döngü ile çalışır (`gpt-3.5-turbo`).
+## Features
+- **Web Scraping (WebBaseLoader):** Fetches content from one or more specified URLs.
+- **Smart Text Splitting:** Uses `RecursiveCharacterTextSplitter` to divide long text into small, overlapping chunks that the LLM can process.
+- **Local Vector Storage:** The vector database (using OpenAI Embeddings) created with `Chroma` is persistently stored in the `.chroma` directory within your project.
+- **Interactive Terminal Bot:** Runs an interactive loop where the user can continuously ask questions through the console (`gpt-3.5-turbo`).
 
-## Kurulum ve Çalıştırma
+## Installation & Usage
 
-1. **Bağımlılıkları Yükleyin:**
+1. **Install Dependencies:**
    ```bash
    pip install -r requirements.txt
    ```
 
-2. **API Anahtarınızı Ayarlayın:**
-   Proje dizininde bir `.env` dosyası oluşturun ve içerisine aşağıdaki gibi OpenAI API anahtarınızı girin:
+2. **Set Your API Key:**
+   Create a `.env` file in the project directory and enter your OpenAI API key as follows:
    ```env
    OPENAI_API_KEY=sk-xxxx...
    ```
 
-3. **Uygulamayı Çalıştırın:**
+3. **Run the Application:**
    ```bash
    python main.py
    ```
-   Çalıştırdığınızda konsol üzerinde "Senin Sorun:" ibaresi belirecektir. Sorularınızı yazabilir, "exit" veya "quit" yazarak çıkış yapabilirsiniz.
+   Once you run it, a "Senin Sorun:" (Your Question:) prompt will appear in the console. You can type your questions and simply type "exit" or "quit" to stop the bot.
